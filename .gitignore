@@ -1,0 +1,8 @@
+# Ignorar el PDF de preparación del taller
+Preparacion_Taller_3.pdf
+
+# Archivos comunes a ignorar
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
